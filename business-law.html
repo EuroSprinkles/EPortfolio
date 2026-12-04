@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business & Law · Carsten Gregory</title>
+  <meta name="description" content="Business law and management projects: IP analysis, contract analysis and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Carsten Gregory, home"><span class="brand-num">CG</span> Carsten Gregory</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <ul class="nav" id="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="business-technology.html">Business Tech</a></li>
+        <li><a href="signature-project.html">Signature Project</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="business-law.html" aria-current="page">Business & Law</a></li>
+        <li><a href="resume-contact.html">Resume & Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Business Management &middot; Pre-Law</p>
+        <h1>Business &amp; Law</h1>
+        <p>Legal analysis and management work from my courses and the GCSU Pre-Law Cohort, added every semester.</p>
+      </div>
+    </section>
+    <section class="block">
+      <div class="wrap">
+        <div class="grid">
+      <article class="card">
+        <div class="card-visual"><img src="ip-analysis.png" alt="First page of my small business intellectual property analysis" data-fallback="IP Analysis" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Intellectual Property Analysis</h3>
+          <p><span class="k">What it is:</span> A study of how trademark, copyright, patent and trade secret law protect a real Georgia small business. <span class="todo">[Course number, semester]</span></p>
+          <p><span class="k">What I did:</span> Analyzed Wilco Printing &amp; Signs, a print and sign shop in Braselton, Georgia. Identified its name and logo as trademarks and its site text and photos as copyrights, and found no realistic patent. Recommended confidentiality agreements and locked-down records to protect its customer lists and pricing as trade secrets.</p>
+          <ul class="tags" aria-label="Skills"><li>Intellectual Property</li><li>Legal Analysis</li><li>Small Business</li></ul>
+          <p class="major-line"><span class="k">Through My Major</span>Small businesses rarely have a lawyer on staff. Spotting what they own and how to protect it is the everyday work of a business attorney.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-visual"><img src="contract-analysis.png" alt="First page of my contract consideration analysis" data-fallback="Contract Analysis" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Contract Consideration Analysis</h3>
+          <p><span class="k">What it is:</span> An analysis of what each side gives and gets in three real agreements. <span class="todo">[LENB course number, Fall 2026]</span></p>
+          <p><span class="k">What I did:</span> Broke down a settlement agreement, a severance agreement and an asset purchase agreement. Identified the consideration for every party, explained how the default provision plans for a breach, and advised the employee in the severance deal as their lawyer.</p>
+          <ul class="tags" aria-label="Skills"><li>Contract Law</li><li>Consideration</li><li>Legal Writing</li><li>Client Advocacy</li></ul>
+          <p class="major-line"><span class="k">Through My Major</span>Contracts are the core of business law. Reading one from each side's view is the first skill I'll use with every client.</p>
+        </div>
+      </article>
+      <article class="card soon">
+        <div class="card-visual"><div class="fallback">In Progress</div></div>
+        <div class="card-body">
+          <h3>Coming <span class="todo">[Spring 2027]</span></h3>
+          <span class="soon-badge">Coming Soon...</span>
+          <p><span class="todo">[Project]</span> from <span class="todo">[MGMT / POLS course number]</span>. I'll add the finished work here as a Showcase Card.</p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; Carsten Gregory &middot; <a href="https://www.linkedin.com/in/YOUR-PROFILE">Carsten on LinkedIn</a></span>
+      <span>Last updated: December 2026</span>
+    </div>
+  </footer>
+  <script>
+    const b = document.querySelector('.menu-btn'), n = document.getElementById('nav');
+    b.addEventListener('click', () => { const o = n.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+    document.querySelectorAll('img[data-fallback]').forEach(img => {
+      const swap = () => { const d = document.createElement('div'); d.className = 'fallback'; d.textContent = img.dataset.fallback; img.replaceWith(d); };
+      if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+    });
+  </script>
+</body>
+</html>
