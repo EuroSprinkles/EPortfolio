@@ -240,3 +240,14 @@ input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3p
 
 /* Fill-in markers: delete the class once you've replaced the text */
 .todo { background: #FFF3A8; color: #1B1E24; padding: 0 4px; border-radius: 4px; }
+
+/* Screenshots fill their card; logos stay contained */
+.card-visual img.shot { object-fit: cover; object-position: top; padding: 0; }
+.gallery img { object-position: top left; }
+@media (max-width: 480px) {
+  .brand { font-size: 1.1rem; white-space: nowrap; }
+  .site-header .wrap { padding: 0 16px; }
+}
+
+.card-visual { overflow: hidden; }
+.card-visual img { position: absolute; inset: 0; }
