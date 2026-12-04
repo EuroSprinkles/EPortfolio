@@ -251,3 +251,34 @@ input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3p
 
 .card-visual { overflow: hidden; }
 .card-visual img { position: absolute; inset: 0; }
+
+/* Business-model loop on the Signature Project page */
+.flow { list-style: none; counter-reset: f; padding: 0; margin: 0; display: grid; gap: 10px; }
+.flow li { counter-increment: f; position: relative; padding: 12px 14px 12px 52px; background: #F3F5FB; border-radius: 10px; }
+.flow li::before {
+  content: counter(f); position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--blue); color: #fff; font-weight: 700; font-size: .85rem; display: grid; place-items: center;
+}
+.flow li strong { display: block; }
+.flow li:last-child { background: var(--ink); color: #D0D4DB; }
+.flow li:last-child strong { color: #fff; }
+
+/* Illustrated mock of the drafting tool */
+.mock { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(27,30,36,.06); }
+.mock-bar { background: var(--ink); padding: 10px 14px; display: flex; gap: 6px; align-items: center; }
+.mock-bar span { width: 10px; height: 10px; border-radius: 50%; background: #4A4F58; }
+.mock-bar em { color: #B9BEC7; font-style: normal; font-size: .85rem; margin-left: 10px; font-weight: 600; }
+.mock-body { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 18px; padding: 22px; }
+.mock-step { background: #F7F8FB; border-radius: 10px; padding: 16px; }
+.mock-select { border: 2px solid var(--blue); border-radius: 8px; padding: 8px 10px; font-weight: 700; font-size: .92rem; background: #fff; }
+.mock-opts { list-style: none; padding: 0; margin: 8px 0 0; font-size: .86rem; color: var(--muted); }
+.mock-opts li { padding: 5px 10px; border-radius: 6px; }
+.mock-opts li.on { background: #EAEEF8; color: var(--blue-dark); font-weight: 700; }
+.mock-btn { margin-top: 14px; background: var(--blue); color: #fff; font-weight: 700; text-align: center; border-radius: 8px; padding: 9px; font-size: .92rem; }
+.mock-step.doc { background: #fff; border: 1px solid var(--line); }
+.mock-title { font-family: Georgia, serif; font-weight: 700; text-align: center; font-size: .9rem; letter-spacing: .04em; margin-bottom: 10px; }
+.mock-line { font-family: Georgia, serif; font-size: .85rem; margin-bottom: 10px; }
+.mock-step.doc i { display: block; height: 8px; border-radius: 4px; background: #E6E8EE; margin-bottom: 8px; }
+.mock-step.doc i.short { width: 62%; }
+.caption { color: var(--muted); font-size: .9rem; margin-top: 10px; }
+@media (max-width: 820px) { .mock-body { grid-template-columns: 1fr; } }

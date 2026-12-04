@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Signature Project · Carsten Gregory</title>
-  <meta name="description" content="Signature Project: Contracts and You, an analysis of an apartment lease as a contract of adhesion.">
+  <meta name="description" content="Signature Project: an AI tool that drafts legal documents for attorneys, saving 5+ hours per document.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -29,50 +29,77 @@
   <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Signature Project</p>
-        <h1>Contracts and You</h1>
-        <p>Analyzing my own apartment lease like a lawyer, and drafting the one change I would negotiate.</p>
+        <p class="eyebrow">Signature Project &middot; Legal Technology</p>
+        <h1>AI Legal Document Drafter</h1>
+        <p>An AI tool I designed and built that lets attorneys draft a complete legal document in a few clicks.</p>
         <div class="meta">
-          <span><strong>Source:</strong> Legal Environment of Business (LENB), Georgia College</span>
-          <span><strong>Completed:</strong> October 2026</span>
-          <span><strong>Type:</strong> Individual assignment</span>
+          <span><strong>Built for:</strong> Gregory Law Group</span>
+          <span><strong>Completed:</strong> Spring 2025</span>
+          <span><strong>Role:</strong> Creator, designer and builder</span>
+          <span><strong>Built with:</strong> Claude (Anthropic)</span>
         </div>
-        <div class="btns" style="margin-top:24px">
-          <a class="btn" href="contract-analysis.pdf">Read my full analysis (PDF)</a>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="mock" role="img" aria-label="Illustration of the drafting tool: choose a document type, choose a saved client, and the tool drafts the full document">
+          <div class="mock-bar"><span></span><span></span><span></span><em>Document Drafter</em></div>
+          <div class="mock-body">
+            <div class="mock-step">
+              <p class="label">1 &middot; Document type</p>
+              <div class="mock-select">Non-Disclosure Agreement</div>
+              <ul class="mock-opts"><li>Asset Purchase Agreement</li><li class="on">Non-Disclosure Agreement</li><li>Warranty Deed</li><li>Operating Agreement</li></ul>
+            </div>
+            <div class="mock-step">
+              <p class="label">2 &middot; Saved client</p>
+              <div class="mock-select">Sample Client, LLC</div>
+              <ul class="mock-opts"><li class="on">Sample Client, LLC</li><li>Example Holdings, Inc.</li><li>Jane Doe</li></ul>
+              <div class="mock-btn">Draft document</div>
+            </div>
+            <div class="mock-step doc">
+              <p class="label">3 &middot; Full draft</p>
+              <p class="mock-title">MUTUAL NON-DISCLOSURE AGREEMENT</p>
+              <p class="mock-line">This Agreement is entered into by <b>Sample Client, LLC</b>, a Georgia limited liability company...</p>
+              <i></i><i></i><i class="short"></i><i></i><i class="short"></i>
+            </div>
+          </div>
         </div>
+        <p class="caption">Illustration with sample data. The real tool holds confidential client information, so it isn't shown here.</p>
       </div>
     </section>
 
     <section class="block">
       <div class="wrap two-col">
         <div class="story">
-          <h3>Overview</h3>
-          <p>In Legal Environment of Business, I was asked to take a contract from my own life and analyze it like a lawyer. I chose my apartment lease, specifically the clause that requires every resident to buy internet from one provider, WhiteSky Communications, through a mandatory technology fee.</p>
+          <h3>The problem</h3>
+          <p>Law firms draft the same kinds of documents over and over: NDAs, asset purchase agreements, deeds. Each one means copying a client's details into a template by hand. That takes hours, and every re-typed name, address or date is a chance for an error.</p>
           <h3>My role</h3>
-          <p>This was an individual assignment. I identified the parties, explained how the agreement was formed, mapped the consideration on both sides, picked out the most important term, tied it to a concept from class and proposed one change I would negotiate.</p>
-          <h3>What I produced</h3>
-          <p>A six-part written analysis. I showed that I accepted the lease both by signing it and by my conduct: paying the deposit, moving in and clicking &ldquo;agree&rdquo; to WhiteSky's terms. I identified the key term: I must pay the fee for the landlord's chosen provider even when the service falls short, and in my apartment the signal doesn't reach every room. I classified the lease as a contract of adhesion, a take-it-or-leave-it form, and explained why courts usually enforce them but read unclear terms against the party who wrote them.</p>
+          <p>I came up with the idea, then designed and built the app myself, using Claude as its AI engine.</p>
+          <h3>What I built</h3>
+          <p>A drafting tool made for attorneys. The firm stores its own document templates and its client information in one place. An attorney selects a document type, such as an APA, an NDA or a deed, then selects a saved client. The tool combines the firm's template with that client's information and drafts the complete document.</p>
           <h3>Result</h3>
-          <p>I drafted a specific fix: a guaranteed minimum speed, such as 250 Mbps, throughout the unit, with a partial refund of the fee for any outage lasting more than two days after I report it. That turns a one-sided obligation into one both parties can measure.</p>
+          <p>The tool saves more than 5 hours per document. Because client information is entered once and reused, it cuts the errors that come from manual re-entry, and it turns document drafting into a repeatable process instead of a blank-page task.</p>
           <h3>Career connection</h3>
-          <p>Most businesses sign contracts someone else wrote: leases, vendor agreements, software terms. As a business attorney, my job will be to find the one-sided term and draft language that fixes it, exactly what I did here. Together with drafting contracts at Gregory Law Group, this project is where I started reading contracts from both sides of the table.</p>
+          <p>As a business attorney, I'll spend my career drafting and reviewing exactly these documents. Building this tool taught me where drafting time and mistakes really come from, and how to apply AI to legal work responsibly. I want to be the attorney who understands both the law in a contract and the system that produces it.</p>
         </div>
         <aside>
-          <figure class="panel" style="margin:0 0 20px;padding:0;overflow:hidden">
-            <img src="contract-analysis.png" alt="First page of my Contracts and You lease analysis">
-          </figure>
           <div class="panel" style="margin-bottom:20px">
-            <p class="label">Skills</p>
-            <ul class="tags"><li>Contract Analysis</li><li>Contracts of Adhesion</li><li>Contract Drafting</li><li>Negotiation</li><li>Legal Writing</li></ul>
+            <p class="label">How it works</p>
+            <ol class="flow">
+              <li><strong>Choose a document</strong>APA, NDA, deed and other frequent filings</li>
+              <li><strong>Choose a client</strong>From the firm's saved client list</li>
+              <li><strong>Combine</strong>The firm's template plus the client's information</li>
+              <li><strong>Draft</strong>Claude writes the complete document</li>
+            </ol>
+          </div>
+          <div class="stats" style="grid-template-columns:1fr 1fr;margin-bottom:20px">
+            <div class="stat"><strong>5+ hrs</strong><span>saved per document</span></div>
+            <div class="stat"><strong>Fewer errors</strong><span>client data entered once</span></div>
           </div>
           <div class="panel">
-            <p class="label">The contract at a glance</p>
-            <ul class="partners">
-              <li><strong>Parties</strong>Me, my landlord, and WhiteSky Communications</li>
-              <li><strong>Formation</strong>Signed lease, plus acceptance by conduct</li>
-              <li><strong>Key term</strong>Mandatory technology fee, one required provider</li>
-              <li><strong>My proposed fix</strong>A speed guarantee with prorated refunds</li>
-            </ul>
+            <p class="label">Skills</p>
+            <ul class="tags"><li>Artificial Intelligence</li><li>Legal Technology</li><li>Product Design</li><li>Process Improvement</li><li>Contract Drafting</li></ul>
           </div>
         </aside>
       </div>
